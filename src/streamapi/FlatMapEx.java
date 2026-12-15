@@ -54,4 +54,5 @@ public class FlatMapEx {
         Set<Character> set=new HashSet<>();
         return str.chars().mapToObj(c->(char)c).filter(c->!set.add(c)).findFirst();
     }
+
 }
